@@ -1,7 +1,7 @@
 # Proofreader for Obsidian
-![GitHub download count](https://img.shields.io/github/downloads/chrisgrieser/obsidian-proofreader/total?label=GitHub%20Downloads&style=plastic)
-![Obsidian downloads](https://img.shields.io/badge/dynamic/json?logo=obsidian&color=%23483699&label=downloads&query=%24%5B%22proofreader%22%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json&style=plastic)
-![Last release](https://img.shields.io/github/v/release/chrisgrieser/obsidian-proofreader?label=Latest%20Release&style=plastic)
+![GitHub Downloads](https://img.shields.io/github/downloads/chrisgrieser/obsidian-proofreader/total?label=GitHub%20Downloads&logo=github&style=plastic)
+![Obsidian Downloads](https://img.shields.io/badge/dynamic/json?logo=obsidian&color=%23483699&label=Obsidian%20Downloads&query=%24%5B%22proofreader%22%5D.downloads&url=https%3A%2F%2Fraw.githubusercontent.com%2Fobsidianmd%2Fobsidian-releases%2Fmaster%2Fcommunity-plugin-stats.json&style=plastic)
+![Last Release](https://img.shields.io/github/v/release/chrisgrieser/obsidian-proofreader?label=Latest%20Release&style=plastic)
 
 AI-based proofreading and stylistic improvements for your writing. Changes are
 inserted as suggestions directly in the editor, similar to the suggested changes
@@ -167,7 +167,7 @@ just check  # runs the pre-commit hook (without committing)
    [./src/providers/request-logic/](./src/providers/request-logic/). This should
    take ~50 lines of code.
 2. In
-   [./src/providers/provider-request-map.tts](./src/providers/provider-request-map.ts),
+   [./src/providers/provider-request-map.tts](./src/providers/provider-request-map.ts)
    add the adapter function to `PROVIDER_REQUEST_MAP`.
 3. In [./src/providers/model-info.ts](./src/providers/model-info.ts)
    add models for the new provider to `MODEL_SPECS`.
